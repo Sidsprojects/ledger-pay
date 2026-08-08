@@ -6,9 +6,10 @@ import { AccountsModule } from './modules/accounts/accounts.module';
 import { TransactionsModule } from './modules/transactions/transactions.module';
 import { LedgerModule } from './modules/ledger/ledger.module';
 import { AuthModule } from './modules/auth/auth.module';
+import { DatabaseModule } from './db/database.module';
 
 @Module({
-  imports: [UsersModule, AccountsModule, TransactionsModule, LedgerModule, AuthModule],
+  imports: [UsersModule, AccountsModule, TransactionsModule, LedgerModule, AuthModule, DatabaseModule],
   controllers: [AppController],
   providers: [AppService],
 })
